@@ -18,7 +18,7 @@ Interested in applying geospatial and data analytics to environmental challenges
 
 ## Selected projects
 
-- **Coastal Flood Exposure and Sea-Level Rise – Norfolk:** MSc dissertation combining LiDAR, GIS modelling, population exposure and statistical analysis.
+[Coastal Flood Exposure and Sea-Level Rise Analysis](https://github.com/davideugenioramos/coastal-flood-exposure-gis-norfolk)
 - [GIS Accessibility Analysis – Isle of Wight](https://github.com/davideugenioramos/gis-accessibility-isle-of-wight)
 - [Renewable Energy and CO2 Analysis – Norway](https://github.com/davideugenioramos/renewable-energy-impacts-norway)
 
